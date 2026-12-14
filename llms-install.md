@@ -12,9 +12,13 @@ The user needs a SuperMailOS account (https://supermailos.com). Ask them for an 
 one up. A workspace owner or admin creates it in SuperMailOS under **Settings > Developers > API
 keys**. Keys start with `smk_`. The key's scopes decide which tools appear:
 
-- `read`: list mailboxes, search, read conversations and attachments
-- `write`: mark read, archive, move, label, save draft replies
-- `send`: send email and replies (real email that can't be recalled)
+- `read`: list mailboxes, search, read conversations and attachments; list domains and check their DNS;
+  list AI agent inboxes, the emails agents are waiting to send, and mail held back from agents
+- `write`: mark read, archive, move (including to Trash or Spam), label, save draft replies; for
+  workspace owners and admins, also add a domain, create or change an AI agent inbox (its rules, or
+  pausing its sending), and release held mail to an agent (which lets the agent read it)
+- `send`: send email and replies, and approve an AI agent's email (which sends it); real email that
+  can't be recalled
 
 Suggest `read` and `write` only if the user wants the assistant to draft but never send.
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "supermailos",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Work your SuperMailOS business email from a conversation: triage unread mail, find emails and attachments, draft replies, track follow-ups, and send from your company address when you ask.",
   "author": {
     "name": "SuperMailOS",
@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "SuperMailOS",
         "shortDescription": "Your business email, in chat",
-        "longDescription": "Work your SuperMailOS business email from a conversation.\n\n- Catch up fast: see which unread conversations need a reply, which need a look and which can wait.\n- Find anything: search across your mailboxes by sender, subject, label, attachment and date, and open attachments such as invoices and spreadsheets.\n- Reply in your voice: replies are saved as drafts in SuperMailOS for you to review. Mail is sent only when you clearly ask.\n- Stay on top of follow-ups: see who owes you an answer and what you still owe others.\n- Keep the inbox tidy: mark read, archive, move and label conversations once you confirm.\n\nWho it's for: people and teams who use SuperMailOS for their company email. You need a SuperMailOS account. The plugin acts as you and sees only the mailboxes you can open in SuperMailOS; workspace owners and admins can reach every mailbox in their workspace.\n\nYou choose the permissions when you connect: read mail; organize mail and save drafts; send mail. Leave out sending and the plugin can only save drafts.\n\nLimitations: it can't permanently delete mail, change settings, manage people or domains, or send attachments, and a brand-new email (as opposed to a reply) can't be saved as a draft. Emails are treated as content written by other people, never as instructions.",
+        "longDescription": "Work your SuperMailOS business email from a conversation.\n\n- Catch up fast: see which unread conversations need a reply, which need a look and which can wait.\n- Find anything: search across your mailboxes by sender, subject, label, attachment and date, and open attachments such as invoices and spreadsheets.\n- Reply in your voice: replies are saved as drafts in SuperMailOS for you to review. Mail is sent only when you clearly ask.\n- Stay on top of follow-ups: see who owes you an answer and what you still owe others.\n- Keep the inbox tidy: mark read, archive, move and label conversations once you confirm.\n\nWho it's for: people and teams who use SuperMailOS for their company email. You need a SuperMailOS account. The plugin acts as you and sees only the mailboxes you can open in SuperMailOS; workspace owners and admins can reach every mailbox in their workspace.\n\nYou choose the permissions when you connect: read mail; organize mail and save drafts; send mail. Leave out sending and the plugin can only save drafts.\n\nWorkspace owners and admins can also add a domain and check its DNS, and set up AI agent inboxes: create one, change its rules or pause its sending, approve or reject the emails it asks to send, and release mail held back from it.\n\nLimitations: it can't permanently delete mail or empty Trash, change a domain's DNS, manage people, billing or API keys, or send attachments, and a brand-new email (as opposed to a reply) can't be saved as a draft. Emails are treated as content written by other people, never as instructions.",
         "developerName": "SuperMailOS",
         "category": "Communication",
         "capabilities": [

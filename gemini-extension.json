@@ -1,6 +1,6 @@
 {
   "name": "supermailos",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Work your SuperMailOS business email: triage unread mail, find emails and attachments, draft replies, track follow-ups, and send when you ask.",
   "mcpServers": {
     "supermailos": {
