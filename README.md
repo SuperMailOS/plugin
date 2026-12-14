@@ -14,6 +14,33 @@ SuperMailOS is managed business email on your own domains. This plugin connects 
   - `reply-drafting`: writes replies as drafts by default; sends only when you explicitly ask.
   - `follow-ups`: lists conversations where you're waiting on someone and ones where someone is waiting on you.
 
+## What the SuperMailOS tools can do
+
+The connector brings 24 tools. Each one acts as you, only on the mailboxes and workspace settings you can already reach in SuperMailOS, and only with the permissions you approved when you connected (read mail; organize mail and save drafts; send mail). The skills ask you before anything is sent, deleted or changed.
+
+**Read, without changing anything** (read mail): list your mailboxes, search mail, list and read conversations and messages, and open attachments. Workspace owners and admins can also list the workspace's domains and check their DNS, list AI agent inboxes, see the emails agents are waiting to send, and see mail held back from agents.
+
+**Change and delete mail** (organize mail and save drafts):
+
+- Mark conversations read or unread, archive them, and add or remove labels.
+- Move a conversation to the inbox, Archive, Trash or Spam. Moving to Trash is how these tools delete mail; they can't empty Trash or delete anything permanently. Moving to Spam also files that sender's future mail as spam.
+- Save a reply as a draft. Nothing is sent.
+
+**Send email** (send mail). Sent email reaches real people and can't be recalled.
+
+- `send_email` sends a new email from one of your mailboxes.
+- `reply_to_thread` sends a reply on a conversation.
+- `decide_agent_approval` approves an email an AI agent asked to send, which sends it as the agent, or rejects it.
+
+**Change access and workspace settings** (organize mail and save drafts, for workspace owners and admins, or an agent's sponsor):
+
+- `create_agent_inbox` creates an email inbox for an AI agent on one of your verified domains. The agent's API key is made only in SuperMailOS, never by these tools.
+- `update_agent_inbox` changes an agent inbox's rules: who it may email without a person's approval, whose mail it may read, its daily sending limits. It can also pause or resume the agent's sending.
+- `decide_held_mail` releases mail that was held back from an AI agent, which gives the agent access to read that conversation, or keeps it from the agent.
+- `add_domain` adds a domain to the workspace and returns the DNS records to publish. It doesn't change the domain's DNS or where its email goes today.
+
+**What the tools can't do**: delete mail permanently or empty Trash, publish anything publicly, make payments or change billing, invite or remove people, change anyone's sign-in or role, create API keys, change a domain's DNS, or send attachments.
+
 ## Requirements
 
 A SuperMailOS account (https://supermailos.com). The connection acts as you, with your current access: you see the mailboxes you can open in SuperMailOS, nothing more. Workspace owners and admins can reach every mailbox in their workspace.
